@@ -1,0 +1,119 @@
+// {
+//   // Visit https://aka.ms/tsconfig to read more about this file
+//   "compilerOptions": {
+//     // File Layout
+//     // "rootDir": "./src",
+//     // "outDir": "./dist",
+
+//     // Environment Settings
+//     // See also https://aka.ms/tsconfig/module
+//     "module": "nodenext",
+//     "target": "esnext",
+//     "types": [],
+//     // For nodejs:
+//     // "lib": ["esnext"],
+//     // "types": ["node"],
+//     // and npm install -D @types/node
+
+//     // Other Outputs
+//     "sourceMap": true,
+//     "declaration": true,
+//     "declarationMap": true,
+
+//     // Stricter Typechecking Options
+//     "noUncheckedIndexedAccess": true,
+//     "exactOptionalPropertyTypes": true,
+
+//     // Style Options
+//     // "noImplicitReturns": true,
+//     // "noImplicitOverride": true,
+//     // "noUnusedLocals": true,
+//     // "noUnusedParameters": true,
+//     // "noFallthroughCasesInSwitch": true,
+//     // "noPropertyAccessFromIndexSignature": true,
+
+//     // Recommended Options
+//     "strict": true,
+//     "jsx": "react-jsx",
+//     "verbatimModuleSyntax": true,
+//     "isolatedModules": true,
+//     "noUncheckedSideEffectImports": true,
+//     "moduleDetection": "force",
+//     "skipLibCheck": true,
+//   }
+// }
+
+// {
+//   "compilerOptions": {
+//     // Use ECMAScript Modules (ESM) with Node.js compatibility.
+//     "module": "NodeNext",
+//     // Controls how modules are resolved. "NodeNext" enables native ESM support.
+//     "moduleResolution": "NodeNext",
+//     // Target ECMAScript Next to enable the latest JavaScript features.
+//     "target": "ESNext",
+//     // Output directory for compiled JavaScript files (only used if "noEmit" is false).
+//     "outDir": "./dist",
+//     // Root directory for TypeScript source files.
+//     "rootDir": "./src",
+//     // Enable all strict type-checking options.
+//     "strict": true,
+//     // Allow importing CommonJS modules in an ES module project.
+//     "esModuleInterop": true,
+//     // Allow importing JSON files directly as modules.
+//     "resolveJsonModule": true,
+//     // Skip checking declaration files in `node_modules` to speed up compilation.
+//     "skipLibCheck": true
+//   }
+// }
+
+// {
+//    "compilerOptions": {
+//       // Environment setup & latest features
+//       "lib": ["ESNext"],
+//       "target": "ESNext",
+//       "module": "Preserve",
+//       "moduleDetection": "force",
+//       "jsx": "react-jsx",
+//       "allowJs": true,
+
+//       // Bundler mode
+//       "moduleResolution": "bundler",
+//       "allowImportingTsExtensions": true,
+//       "verbatimModuleSyntax": true,
+//       "noEmit": true,
+
+//       // Best practices
+//       "strict": true,
+//       "skipLibCheck": true,
+//       "noFallthroughCasesInSwitch": true,
+//       "noUncheckedIndexedAccess": true,
+//       "noImplicitOverride": true,
+
+//       // Some stricter flags (disabled by default)
+//       "noUnusedLocals": false,
+//       "noUnusedParameters": false,
+//       "noPropertyAccessFromIndexSignature": false
+//    }
+// }
+{
+  "compilerOptions": {
+    // Use ECMAScript Modules (ESM) with Node.js compatibility.
+    "module": "NodeNext",
+    // Controls how modules are resolved. "NodeNext" enables native ESM support.
+    "moduleResolution": "NodeNext",
+    // Target ECMAScript Next to enable the latest JavaScript features.
+    "target": "ESNext",
+    // Output directory for compiled JavaScript files (only used if "noEmit" is false).
+    "outDir": "./dist",
+    // Root directory for TypeScript source files.
+    "rootDir": "./src",
+    // Enable all strict type-checking options.
+    "strict": true,
+    // Allow importing CommonJS modules in an ES module project.
+    "esModuleInterop": true,
+    // Allow importing JSON files directly as modules.
+    "resolveJsonModule": true,
+    // Skip checking declaration files in `node_modules` to speed up compilation.
+    "skipLibCheck": true
+  }
+}
